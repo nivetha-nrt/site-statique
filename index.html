@@ -4,76 +4,100 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <title>Klivio</title>
 </head>
 <body>
     <header>
         <nav class="navbar">
-            <ul class="nav-list">
-                <li id="logo">
+                <div class="logo">
                     <a href="index.html">
                         <img src="maquette/logo.png" alt="logo Klivio">
                     </a>
-                </li>
-                <li class="formation-link">
-                    <a href="#">Les formations</a>
-                </li>
-                <li>
-                    <input type="text" id="search" name="search placeholder" placeholder="Rechercher">
-                </li>
-                <div>
-                    <li id="connexion-button">
-                        <a href="#">
-                            <button>Connexion</button>
-                        </a>
-                    </li>
-                    <li id="inscription-button">
-                        <button>Inscription</button>
-                    </li>
                 </div>
-            </ul>
+                <div class="formation-link">
+                    <a href="#">Les formations</a>
+                </div>
+                <div class="search">
+                    <input type="text" name="search" placeholder="Rechercher">
+                    <button><img src="maquette/icone-search.png" alt="icon-search"></button>
+                </div>
+                <div class="buttons">
+                    <a href="#">
+                        <button class="connexion">Connexion</button>
+                    </a>
+                    <a href="#">
+                        <button class="inscription">Inscription</button>
+                    </a>
+                </div>
         </nav>
     </header>
 
     <main>
+        
         <div class="hero">
             <h1>Klivio, l'allié de votre progression</h1>
             <p>Les meilleurs formations sur le développement personnel</p>
             <button>En savoir plus</button>   
         </div>
 
-
         <div class="populars-formations">
+
             <h2>Les formations populaires</h2>
+
             <div class="formation-list">
+
                 <div class="formation-item">
-                    <img src="maquette/img-course.png" alt="Formation parler en public">
+                    <div class="formation-image">
+                        <img src="maquette/img-course.png" alt="Parler en public">
+                        <span class="price">15,99 € <del>60 €</del></span>
+                    </div>
                     <h3>Parler en public</h3>
-                    <p>Sonia Lefèvre | Coach prise de parole</p>
-                    <p>Gagnez en aisance et captez votre auditoire</p>
+                    <p class="author">Sonia Lefèvre | Coach prise de parole</p>
+                    <div class="stars">★★★★★</div>
+                    <p class="description">Gagnez en aisance et captez votre auditoire</p>
                 </div>
+
                 <div class="formation-item">
-                    <img src="maquette/img-course.png" alt="Formation gérer le stress">
+                    <div class="formation-image">
+                        <img src="maquette/img-course.png" alt="Gérer le stress">
+                        <span class="price">15,99 € <del>60 €</del></span>
+                    </div>
                     <h3>Gérer le stress</h3>
-                    <p>Lucie Garnier | Formatrice</p>
-                    <p>Apprenez à rester serein face aux défis</p>
+                    <p class="author">Lucie Garnier | Formatrice</p>
+                    <div class="stars">★★★★<span>★</span></div>
+                    <p class="description">Apprenez à rester serein face aux défis</p>
                 </div>
+
                 <div class="formation-item">
-                    <img src="maquette/img-course.png" alt="Formation travailler en équipe">
+                    <div class="formation-image">
+                        <img src="maquette/img-course.png" alt="Travailler en équipe">
+                        <span class="price">15,99 € <del>60 €</del></span>
+                    </div>
                     <h3>Travailler en équipe</h3>
-                    <p>David Moreau | Expert</p>
-                    <p>Collaborez efficacement, même à distance</p>
+                    <p class="author">David Moreau | Expert</p>
+                    <div class="stars">★★★★★</div>
+                    <p class="description">Collaborez efficacement, même à distance</p>
                 </div>
+
                 <div class="formation-item">
-                    <img src="maquette/img-course.png" alt="Formation gérer son temps">
+                    <div class="formation-image">
+                        <img src="maquette/img-course.png" alt="Gérer son temps">
+                        <span class="price">15,99 € <del>60 €</del></span>
+                    </div>
                     <h3>Gérer son temps</h3>
-                    <p>Claire Dumas | Coach organisation</p>
-                    <p>Optimisez vos journées et gagnez en efficacité</p>
-                </div>
+                    <p class="author">Claire Dumas | Coach organisation</p>
+                    <div class="stars">★★★★<span>★</span></div>
+                    <p class="description">Optimisez vos journées et gagnez en efficacité</p>
             </div>
-            <button>Voir plus de formations</button>
 
         </div>
+        <button class="more-formations">Voir plus de formations</button>
+
+    </div>
+
 
         <div class="formation-récente" >
             <h2>Les formations récentes</h2>
