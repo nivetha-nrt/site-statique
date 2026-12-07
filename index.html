@@ -3,10 +3,239 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Klivio</title>
 </head>
 <body>
-    <h1>Hello</h1>
-    
+    <header>
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li id="logo">
+                    <a href="index.html">
+                        <img src="maquette/logo.png" alt="logo Klivio">
+                    </a>
+                </li>
+                <li class="formation-link">
+                    <a href="#">Les formations</a>
+                </li>
+                <li>
+                    <input type="text" id="search" name="search placeholder" placeholder="Rechercher">
+                </li>
+                <div>
+                    <li id="connexion-button">
+                        <a href="#">
+                            <button>Connexion</button>
+                        </a>
+                    </li>
+                    <li id="inscription-button">
+                        <button>Inscription</button>
+                    </li>
+                </div>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero">
+            <h1>Klivio, l'allié de votre progression</h1>
+            <p>Les meilleurs formations sur le développement personnel</p>
+            <button>En savoir plus</button>   
+        </div>
+
+
+        <div class="formations">
+            <h2>Les formations populaires</h2>
+
+            <div class="formation-item">
+                <img src="maquette/img-course.png" alt="Formation parler en public">
+                <h3>Parler en public</h3>
+                <p>Sonia Lefèvre | Coach prise de parole</p>
+                <p>Gagnez en aisance et captez votre auditoire</p>
+            </div>
+            <div class="formation-item">
+                <img src="maquette/img-course.png" alt="Formation gérer le stress">
+                <h3>Gérer le stress</h3>
+                <p>Lucie Garnier | Formatrice</p>
+                <p>Apprenez à rester serein face aux défis</p>
+            </div>
+            <div class="formation-item">
+                <img src="maquette/img-course.png" alt="Formation travailler en équipe">
+                <h3>Travailler en équipe</h3>
+                <p>David Moreau | Expert</p>
+                <p>Collaborez efficacement, même à distance</p>
+            </div>
+            <div class="formation-item">
+                <img src="maquette/img-course.png" alt="Formation gérer son temps">
+                <h3>Gérer son temps</h3>
+                <p>Claire Dumas | Coach organisation</p>
+                <p>Optimisez vos journées et gagnez en efficacité</p>
+            </div>
+
+            <button>Voir plus de formations</button>
+
+        </div>
+
+        <div class="formation-récente" >
+            <h2>Les formations récentes</h2>
+            <div>
+
+                <div class="formation-item">
+                    <img src="maquette/img-course.png" alt="Formation mieux communiquer">
+                    <h3>Mieux communiquer</h3>
+                    <p>Julien Martel | Coach en comm.</p>
+                    <p>Améliorez vos échanges et votre impact relationnel</p>
+                </div>
+                <div class="formation-item">
+                    <img src="maquette/img-course.png" alt="Formation maîtriser ses émotions">
+                    <h3>Maîtriser ses émotions</h3>
+                    <p>Amel Benali | Psy. du travail</p>
+                    <p>Développez calme et intelligence émotionnelle</p>
+                </div>
+                <div class="formation-item">
+                    <img src="maquette/img-course.png" alt="Formation résoudre les problèmes">
+                    <h3>Résoudre les problèmes</h3>
+                    <p>Thomas Rivière | Expert</p>
+                    <p>Analysez, décidez et trouvez des solutions durables</p>
+                </div>
+                <div class="formation-item">
+                    <img src="maquette/img-course.png" alt="Formation leadership positif">
+                    <h3>Leadership positif</h3>
+                    <p>Marc Nguyen | Consultant</p>
+                    <p>Inspirez, motivez et fédérez votre équipe</p>
+                </div>
+
+            </div>
+            
+            <button>Voir plus de formations</button>
+            
+        </div>
+
+        <div class="avis">
+            <h2>Avis clients</h2>
+
+            <div class="avis-item">
+                <img src="maquette/juliette.png" alt="Juliette avis client">
+                <p>Juliette</p>
+                <p>J'ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et projets pratiques qui m’ont permis d’appliquer immédiatement les notions. L’interface est claire et la progression est motivante — parfait pour se former en autonomie.</p>
+            </div>
+            <div class="avis-item">
+                <img src="maquette/camille.png" alt="Camille avis client">
+                <p>Camille</p>
+                <p>Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le support et les corrections automatiques ont vraiment aidé. Idéal pour démarrer et progresser rapidement.</p> 
+            </div>
+        </div>
+
+        <div class="avantages">
+            <div class="avantage-item">
+                <img src="" alt="">
+                <p>Suivi de sa progression</p>
+            </div>
+            <div class="avantage-item">
+                <img src="" alt="">
+                <p>Exercices et QCM pour la mise en pratique</p>
+            </div>
+            <div class="avantage-item">
+                <img src="" alt="">
+                <p>Possibilité de télécharger/imprimer les formations</p>
+            </div>
+            <div class="avantage-item">
+                <img src="" alt="">
+                <p>Contenu qualitatif et vérifié</p>
+            </div>
+            <div class="avantage-item">
+                <img src="" alt="">
+                <p>Suivi en autonomie, 24h/24, 7j/7</p>
+            </div>
+            <div class="avantage-item">
+                <img src="" alt="">
+                <p>Espaces d'échanges dédiés pour poser ses questions sur les formations</p>
+            </div>
+            <img src="maquette/avantages.png" alt="avantages klivio">
+        </div>
+
+        <div class="create">
+            <img src="maquette/become-author.png" alt="créez vos formations">
+
+            <div class="create-item">
+                <img src="" alt="">
+                <p>Commission unique, au pourcentage sur les ventes</p>
+            </div>
+                <div class="create-item">
+                <img src="" alt="">
+                <p>Mise en avant sur la plateforme</p>
+            </div>
+            <div class="create-item">
+                <img src="" alt="">
+                <p>Contrôle total sur le cours : contenu, prix</p>
+            </div>
+            <div class="create-item">
+                <img src="" alt="">
+                <p>Fonctionnalités avancées : espace commentaires, possibilité de créer des QCM, exercices, vidéos, téléchargement en PDF, suivi des statistiques des ventes, gestion de codes promos, gestion de la facturation, etc </p>
+            </div>
+            <div class="create-item">
+                <img src="" alt="">
+                <p>Le professeur reste 100% propriétaire de sa formation et conserve tous ses droits d'auteur</p>
+            </div>
+
+        </div>
+
+        <div class="about-klivio">
+            <h3>A propos de klivio</h3>
+            <p>Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative. Nous nous engageons à assurer une rémunération équitable pour les créateurs de contenu, reconnaissant la qualité de leur travail. Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité nécessaire pour explorer divers sujets. La transparence est au cœur de notre démarche, garantissant une clarté totale sur les formations que les instructeurs proposent. Ensemble, ces valeurs forment le socle d'une éducation enrichissante et équitable, guidant notre mission d'offrir des opportunités d'apprentissage de qualité</p>
+            <img src="maquette/logo.png" alt="logo klivio">
+        </div>
+
+        <div class="contact-us">
+            <form action="#" method="post">
+                <input type="name" placeholder="Nom">
+                <input type="email" name="email" placeholder="Email" id="email">
+                <button type="submit">Envoyer</button>        
+            </form>
+        </div>
+
+    </main>
+
+
+    <footer>
+        <div class="mentions">
+            <img src="maquette/logo.png" alt="logo footer" id="logo-footer">
+            <div class="mentions-legales">
+                <h4>Mentions légales</h4>
+                <ul>
+                    <li><a href="#">CGU</a></li>
+                    <li><a href="#">CGV</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="coordonnees">
+                <h4>Coordonnées</h4>
+
+                <div>
+                    <img src="#" alt="icone-map">
+                    <p>1 place de la république,<br>75003 Paris</p>
+                </div>
+
+                <div>
+                    <img src="#" alt="icone-tel">
+                    <p>01.02.03.04.05</p>
+                </div>
+
+                <div>
+                    <img src="#" alt="icone-mail">
+                    <p>contact@klivio.fr</p>
+                </div>
+            </div>
+        </div>    
+
+        <div class="social-media">
+            <p>Suivez-nous</p>
+            <img src="#" alt="icone-facebook">
+            <img src="#" alt="icone-X">
+            <img src="#" alt="icone-instagram">
+            <img src="#" alt="icone-linkedin">
+        </div>
+    </footer>
+
 </body>
 </html>

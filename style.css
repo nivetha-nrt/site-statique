@@ -1,0 +1,132 @@
+header {
+    background-color: #152237;
+    border: 16px;
+    margin: 0;
+    padding-left: 8px;
+    padding-right: 8px;
+    justify-content: center;
+}
+
+.nav-list #logo { 
+    width: 84;
+    height: 31;
+    top: 25px;
+    left: 98px;
+    opacity: 1;
+
+}
+
+.formation-link {
+    width: 477;
+    height: 40;
+    top: 20px;
+    left: 603px;
+    opacity: 1;
+    border-width: 1px;
+}
+
+#connexion-button {
+    width: 130;
+    height: 40;
+    top: 20px;
+    left: 1300px;
+    opacity: 1;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+}
+
+#inscription-button {
+    width: 130;
+    height: 40;
+    top: 20px;
+    left: 1449px;
+    opacity: 1;
+    border-radius: 6px;
+    background: linear-gradient(95.98deg, #44DD8A 8.7%, #15B7E2 100%);
+}
+
+header ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    justify-content: center;
+}
+
+.hero {
+    background-image: 
+    linear-gradient(94.01deg, rgba(68, 221, 138, 0.8) 3.11%, rgba(21, 183, 226, 0.8) 98.45%),
+    url(maquette/bg-header.png);
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+    width: 1,680px;
+    padding-top: 50px;
+}
+
+.hero h1 {
+    width: 1021;
+    height: 59;
+    top: 149px;
+    left: 329px;
+    opacity: 1;
+    color: #152237;
+    font-family: Montserrat;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+}
+
+.hero p {
+    color: #000000;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+}
+
+.hero button {
+    display: block;
+    margin: auto;
+    width: 130;
+    height: 40;
+    opacity: 1;
+    border-radius: 6px;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    text-align: center;
+}
+
+
+
+
+.formation-récente {
+    width: 1680;
+    height: 632;
+    top: 1162px;
+    opacity: 1;
+    background: #152237;
+}
+
+.formation-récente h3 {
+    color: #FFFFFF;
+}
