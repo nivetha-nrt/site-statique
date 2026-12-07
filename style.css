@@ -7,6 +7,7 @@ header {
     justify-content: center;
 }
 
+
 .nav-list #logo { 
     width: 84;
     height: 31;
@@ -116,6 +117,50 @@ header a {
     text-align: center;
 }
 
+.populars-formations h2 {
+    font-family: Montserrat;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 36px;
+    color: #152237;
+    line-height: 72px;
+    letter-spacing: -1.5%;
+    width: 486;
+    height: 72;
+    top: 30px;
+    left: 97px;
+    opacity: 1;
+}
+
+.formation-list {
+    display: flex;
+}
+
+.formation-item {
+    width: 307;
+    height: 362;
+    top: 136px;
+    left: 100px;
+    opacity: 1;
+}
+
+.populars-formations button {
+    display: block;
+    margin: auto;
+    width: 225;
+    height: 40;
+    left: -48px;
+    opacity: 1;
+    border-radius: 6px;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    text-align: center;
+    background-color: #152237;
+    color: #FFFFFF;
+}
 
 
 
@@ -123,10 +168,77 @@ header a {
     width: 1680;
     height: 632;
     top: 1162px;
+    color: #FFFFFF;
     opacity: 1;
     background: #152237;
 }
 
+
+.formation-récente-list {
+    display: flex;
+}
+
 .formation-récente h3 {
     color: #FFFFFF;
+}
+
+.formation-récente button {
+    display: block;
+    margin: auto;
+    width: 225;
+    height: 40;
+    left: -48px;
+    opacity: 1;
+    border-radius: 6px;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    text-align: center;
+}
+
+.avis h2 {
+    display: flex;
+    justify-self: center;
+    margin: auto;
+    width: 289;
+    height: 36;
+    top: 58px;
+    left: 695px;
+    opacity: 1;
+    font-family: Montserrat;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 40px;
+    line-height: 36px;
+    letter-spacing: -1.5%;
+    text-transform: uppercase;
+}
+
+.avis-list {
+    display: flex;
+    margin: auto;
+}
+
+.avis-item img {
+border-radius: 50%;
+}
+
+.avis-item h3 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 36px;
+    letter-spacing: -1.5%;
+    color: #152237;
+}
+
+.avantages {
+    display: flex;
+    background: #F5F5F5;
+}
+
+.avantage-item {
+    display: flex;
 }
