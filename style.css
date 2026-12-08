@@ -144,7 +144,7 @@ header {
     background-image: linear-gradient(94.01deg, rgba(68, 221, 138, 0.8) 3.11%, rgba(21, 183, 226, 0.8) 98.45%), url(maquette/bg-header.png);
     background-size: 100% 100%;
     background-position: center;
-    height: 451px;
+    height: 550px;
     width: 1,680px;
     display: flex;
     flex-direction: column;
@@ -382,6 +382,8 @@ header {
 }
 
 .avis h2 {
+    display: flex;
+    justify-content: center;
     color: #152237;
     font-size: 40px;
     font-weight: 900;
@@ -394,12 +396,14 @@ header {
 
 .avis-list {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
 }
 
 
 .avis-item {
-    width: 100%;
+    width: 690px;
+    margin: 20px;
+    padding: 1px;
     min-width: 0;
 }
 
@@ -407,48 +411,33 @@ header {
    border-radius: 50%
 }
 
-/*
-.avis h2 {
-    display: flex;
-    justify-self: center;
-    margin: auto;
-    width: 289;
-    height: 36;
-    top: 58px;
-    left: 695px;
-    opacity: 1;
-    font-family: Montserrat;
-    font-weight: 900;
-    font-style: Black;
-    font-size: 40px;
-    line-height: 36px;
-    letter-spacing: -1.5%;
-    text-transform: uppercase;
-}
-
-.avis-list {
-    display: flex;
-    margin: auto;
-}
-
-.avis-item img {
-border-radius: 50%;
-}
-
-.avis-item h3 {
-    font-family: Montserrat;
-    font-weight: 700;
-    font-size: 24px;
-    line-height: 36px;
-    letter-spacing: -1.5%;
-    color: #152237;
-}
+/*LES AVANTAGES KLIVIO */
 
 .avantages {
     display: flex;
     background: #F5F5F5;
+    width: 100%;
+    padding: 45px 5.8%;
 }
 
+.avantages h2 {
+    color: #152237;
+    font-size: 40px;
+    font-weight: 900;
+    margin-bottom: 50px;
+    line-height: 36px;
+    letter-spacing: -1,5%;
+    text-transform: uppercase;
+}
+
+
+
+.avantages img {
+    display: block;
+    justify-content: end;
+}
+
+/*
 .avantage-item {
     display: flex;
 }
