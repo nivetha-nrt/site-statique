@@ -518,12 +518,12 @@ header {
 
 .about-klivio-text {
     width: 50%;
-    margin: 20px;
     padding: 90px;
     font-weight: 400px;
     font-size: 18px;
     line-height: 28px;
     letter-spacing: -1.5%;
+    background-color: #F5F5F5;
 }
 
 .about-klivio-text p {
