@@ -46,7 +46,6 @@ header {
     display: block;
     width: 100px;
     height: 50px;
-    opacity: 1;
     object-fit: contain;
 }
 
@@ -503,6 +502,7 @@ header {
 
 .about-klivio {
     display: flex;
+    height: 700px;
 }
 
 .about-klivio-text h3 {
@@ -518,7 +518,7 @@ header {
 
 .about-klivio-text {
     width: 50%;
-    padding: 90px;
+    padding: 100px;
     font-weight: 400px;
     font-size: 18px;
     line-height: 28px;
