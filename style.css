@@ -405,19 +405,22 @@ header {
     margin: 20px;
     padding: 1px;
     min-width: 0;
+    line-height: 36px;
 }
 
 .avis-item img {
    border-radius: 50%
 }
 
+
 /*LES AVANTAGES KLIVIO */
 
 .avantages {
     display: flex;
+    justify-content: space-around;
     background: #F5F5F5;
     width: 100%;
-    padding: 45px 5.8%;
+    padding: 90px;
 }
 
 .avantages h2 {
@@ -431,13 +434,108 @@ header {
 }
 
 
-
-.avantages img {
-    display: block;
-    justify-content: end;
-}
-
-/*
 .avantage-item {
     display: flex;
+    margin: 5px;
+    font-weight: 400px;
+    font-size: 24px;
+    line-height: 28px;
+    letter-spacing: -1.5%;
+    margin-bottom: 20px;
+}
+
+
+.avantage-item img {
+    width: 30px;
+    height: 30px;
+    margin-right: 40px;
+}
+
+
+/*CREEZ VOS FORMATIONS AVEC KLIVIO    */
+
+.create {
+    display: flex;
+    justify-content: space-around;
+    background: #44DD8A;
+    width: 100%;
+    padding: 90px;
+}
+
+.create h2 {
+    color: #152237;
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: 900;
+    margin-bottom: 50px;
+    line-height: 36px;
+    letter-spacing: -1,5%;
+    text-transform: uppercase;
+}
+
+.create-list {
+    padding-left: 100px;
+    padding-right: 50px;
+    align-items: start;
+}
+
+.create-item {
+    display: flex;
+    align-items: start;
+    margin: 5px;
+    font-weight: 400px;
+    font-size: 24px;
+    line-height: 28px;
+    letter-spacing: -1.5%;
+    margin-bottom: 20px;
+}
+
+
+.create-item img {
+    width: 30px;
+    height: 30px;
+    margin-right: 40px;
+}
+
+
+/*ABOUT KLIVIO*/
+
+.about-klivio {
+    display: flex;
+}
+
+.about-klivio-text h3 {
+    padding-bottom: 40px;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 40px;
+    line-height: 36px;
+    letter-spacing: -1.5%;
+    text-transform: uppercase;
+}
+
+
+.about-klivio-text {
+    width: 50%;
+    margin: 20px;
+    padding: 90px;
+    font-weight: 400px;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: -1.5%;
+}
+
+.about-klivio-text p {
+    padding-bottom: 20px;
+}
+
+.about-klivio-img {
+    background-color: #152237;
+    width: 50%;    
+}
+
+.about-klivio-img img {
+    display: block;
+    margin: auto;
 }
