@@ -797,3 +797,17 @@ footer .footer-buttons {
     letter-spacing: -1.5%;
     vertical-align: middle;
 }
+
+
+.rights::before {
+    content: "";
+    display: block;
+    width: 350px;
+    height: 1px;
+    background-color: #44DD8A;
+    margin: 35px auto 0;
+}
+
+.rights {
+    color: #FFFFFF;
+}
