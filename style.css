@@ -679,15 +679,13 @@ footer {
     display: flex;
     justify-content: space-around;
     flex-direction: row;
-    padding-top: 50px;    
-    padding-left: 20px;
-    padding-right: 20px;
+    padding-top: 50px;
 }
 
 
 
 #logo-footer {  
-    width: 243px;
+    width: 200px;
     height: 87px;
     object-fit: contain;
 }
@@ -697,10 +695,9 @@ footer {
     flex-direction: row;
 }
 
-
-
 .mentions-legales {
     color: #FFFFFF;
+    margin-right: 100px;
 }
 
 .mentions-legales h3 {
@@ -802,12 +799,29 @@ footer .footer-buttons {
 .rights::before {
     content: "";
     display: block;
-    width: 350px;
-    height: 1px;
+    margin: auto;
+    width: 90%;
+    align-items: center;
+    height: 2px;
     background-color: #44DD8A;
-    margin: 35px auto 0;
+    margin-top: 20px;
 }
 
 .rights {
     color: #FFFFFF;
+    height: 100px;
+    
+}
+
+.rights p {
+    margin-top: 10px;
+}
+
+.social-media {
+    display: flex;
+    align-items: center;
+}
+
+.social-media img {
+    padding: 10px;
 }
