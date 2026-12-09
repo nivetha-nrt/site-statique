@@ -664,9 +664,9 @@ header {
 
 footer::before {
     content: "";
-    display: flex;
+    display: block;
     width: 100%;
-    height: 15px;
+    height: 20px;
     background: linear-gradient(90.01deg, #44DD8A 2.38%, #18A0FB 100%);
 }
 
@@ -677,15 +677,15 @@ footer {
 
 .end {
     display: flex;
-    justify-content: space-around;
-    flex-direction: row;
-    padding-top: 50px;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 88%;
+    margin: auto;
+    padding-top: 90px;
 }
 
-
-
 #logo-footer {  
-    width: 200px;
+    width: 245px;
     height: 87px;
     object-fit: contain;
 }
@@ -693,6 +693,7 @@ footer {
 .informations {
     display: flex;
     flex-direction: row;
+    gap: 100px;
 }
 
 .mentions-legales {
@@ -700,12 +701,14 @@ footer {
     margin-right: 100px;
 }
 
-.mentions-legales h3 {
+.mentions-legales h3,
+.coordonnees h3  {
     padding-bottom: 20px;
     font-weight: 700;
     font-size: 15px;
     line-height: 24px;
     letter-spacing: 1.5%;
+    margin-top: 0;
 }
 
 .mentions-legales ul {
@@ -731,18 +734,11 @@ footer {
     color: #FFFFFF;
 }
 
-.coordonnees h3 {
-    padding-bottom: 20px;
-    font-weight: 700;
-    font-size: 15px;
-    line-height: 24px;
-    letter-spacing: 1.5%;
-}
 
 .coordonnes-item {
     display: flex;
-    padding-bottom: 10px;
     align-items:flex-start;
+    padding-bottom: 5px;
     font-weight: 400;
     font-size: 15px;
     line-height: 24px;
@@ -754,6 +750,10 @@ footer {
     height: 25px;
     margin-right: 20px;
     object-fit: contain;
+}
+
+.coordonnees p {
+    margin: 0;
 }
 
 
@@ -795,33 +795,38 @@ footer .footer-buttons {
     vertical-align: middle;
 }
 
-
-.rights::before {
-    content: "";
-    display: block;
-    margin: auto;
-    width: 90%;
-    align-items: center;
+.footer-divider {
+    width: 88%;
     height: 2px;
     background-color: #44DD8A;
-    margin-top: 20px;
+    margin: 35px auto 0;
 }
 
 .rights {
     color: #FFFFFF;
+    width: 88%;
     height: 100px;
-    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    padding-top: 15px;
+    font-size: 14px;
 }
 
 .rights p {
-    margin-top: 10px;
+    margin: 10px;
 }
 
 .social-media {
     display: flex;
     align-items: center;
+    gap: 10px;
 }
 
 .social-media img {
-    padding: 10px;
+    width: 40px;
+    height: 40px;
+    padding: 5px;
+    object-fit: contain;
 }
