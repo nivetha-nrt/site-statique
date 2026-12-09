@@ -595,7 +595,7 @@ header {
 .contact-us h2::after {
     content: "";
     display: block;
-    width: 395px;
+    width: 350px;
     height: 1px;
     background-color: #44DD8A;
     margin: 35px auto 0;
@@ -605,7 +605,7 @@ header {
     display: flex;
     flex-direction: column;
     gap: 50px;
-    padding-top: 70px;
+    padding-top: 60px;
     padding-left: 200px;
     padding-right: 200px;
 }
@@ -617,13 +617,15 @@ header {
 }
 
 .contact-us input {
-    width: 50%;
+    width: 45%;
     height: 50px;
     padding: 20px;
     color: #FFFFFF;
     background-color: #152237;
     border: none;
-    font-size: 16px;
+    font-weight: 400;
+    font-size: 15px;
+    letter-spacing: -1.5%;
     box-sizing: border-box;
 }
 
@@ -634,7 +636,10 @@ header {
     background-color: #152237;
     color: #FFFFFF;
     border: none;
+    font-weight: 400;
     font-size: 16px;
+    line-height: 24px;
+    letter-spacing: -1.5%;
     box-sizing: border-box;
 }
 
@@ -657,18 +662,6 @@ header {
 
 /* FOOTER */
 
-footer {
-    background-color: #152237;
-    /* display: flex;
-    flex-direction: row; */
-}
-
-.mentions {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-}
-
 footer::before {
     content: "";
     display: flex;
@@ -677,7 +670,130 @@ footer::before {
     background: linear-gradient(90.01deg, #44DD8A 2.38%, #18A0FB 100%);
 }
 
+footer {
+    background-color: #152237;
+    height: 490px;
+}
+
+.end {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    padding-top: 50px;    
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+
+
+#logo-footer {  
+    width: 243px;
+    height: 87px;
+    object-fit: contain;
+}
+
+.informations {
+    display: flex;
+    flex-direction: row;
+}
+
+
+
 .mentions-legales {
-    text-decoration: none;
     color: #FFFFFF;
+}
+
+.mentions-legales h3 {
+    padding-bottom: 20px;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 24px;
+    letter-spacing: 1.5%;
+}
+
+.mentions-legales ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.mentions-legales li {
+    padding-bottom: 5px;
+}
+
+.mentions-legales a {
+    text-decoration: none;
+    color: inherit;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 24px;
+    letter-spacing: -1.5%;
+}
+
+.coordonnees {
+    color: #FFFFFF;
+}
+
+.coordonnees h3 {
+    padding-bottom: 20px;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 24px;
+    letter-spacing: 1.5%;
+}
+
+.coordonnes-item {
+    display: flex;
+    padding-bottom: 10px;
+    align-items:flex-start;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 24px;
+    letter-spacing: -1.5%;
+}
+
+.coordonnes-item img {
+    width: 25px;
+    height: 25px;
+    margin-right: 20px;
+    object-fit: contain;
+}
+
+
+footer .footer-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.end .footer-buttons button {
+    padding: 9px;
+    border-radius: 6px;
+    border: none;
+    width: 150px;
+    height: 50px;
+    cursor: pointer;
+}
+
+.connexion {
+    background-color: #FFFFFF;
+    color: #152237;
+    width: 80px;
+    height: 18px;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    vertical-align: middle;
+}
+
+.inscription {
+    background: linear-gradient(94.01deg, rgba(68, 221, 138, 0.8) 3.11%, rgba(21, 183, 226, 0.8) 98.45%);
+    width: 80px;
+    height: 18px;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    vertical-align: middle;
 }
