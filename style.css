@@ -541,7 +541,7 @@ header {
     background-color: #F5F5F5;
 }
 
-.about-klivio-text h3 {
+.about-klivio-text h2 {
     padding-bottom: 40px;
     font-weight: 900;
     color: #152237;
@@ -894,20 +894,198 @@ footer .footer-buttons {
 
     /* AVIS CLIENTS */
 
+    .avis {
+        padding: 35px 20px;
+    }
+
     .avis h2 {
         font-size: 28px;
+        margin-bottom: 30px;
         text-align: center;
-        margin-bottom: 5px;
+
+    }
+
+    .pdp-client{
+        align-items: center;    
     }
 
     .avis-list {
         flex-direction: column;
-        gap: 35px;
     }
 
     .avis-item {
-        width: 50%;
-        margin: 10px;
+        width: 100%;
+        margin: 15px 0;
+        line-height: 25px;
     }
+
+    .avis p{
+        font-size: 14px;
+    }
+
+
+
+    /* LES AVANTAGES CLIENTS */
+    
+    .avantages {
+        flex-direction: column;
+        padding: 35px 20px;
+        gap: 35px;
+    }
+
+    .avantage {
+        width: 100%;
+    }
+
+    .avantage h2 {
+        text-align: center;
+        font-size: 28px;
+        line-height: 1.2;
+    }
+
+    .avantage-item {
+        font-size: 18px;
+        line-height: 15px;
+    }
+
+    .avantage-item img {
+        width: 26px;
+        height: 26px;
+        margin-right: 10px;
+        flex-shrink: 0;
+    }
+
+    #img-avantage {
+        width: 100%;
+        height: auto;
+    }
+
+
+    /* CRÉEZ VOS FORMATIONS */
+
+    .create {
+        flex-direction: column;
+        padding: 35px 20px;
+        gap: 35px;
+    }
+
+    .create img {
+        width: 100%;
+        height: auto;
+    }
+
+    .create h2 {
+        text-align: center;
+        font-size: 28px;
+        line-height: 1.2;
+    }
+
+    .create-list {
+        width: 100%;
+        padding-left: 15px;
+
+    }
+
+    .create-item {
+        font-size: 18px;
+        line-height: 20px;
+    }
+
+    .create-item img {
+        width: 26px;
+        height: 26px;
+        margin-right: 10px;
+        flex-shrink: 0;
+    }
+
+
+    /* À PROPOS DE NOUS */
+
+    .about-klivio {
+        flex-direction: column;
+        height: auto;
+    }
+
+   .about-klivio-text h2 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .about-klivio-text {
+        width: 100%;
+        padding: 35px 20px;
+        font-size: 18px;
+    } 
+
+    .about-klivio-img {
+        width: 100%;
+        min-height: 250px;
+        padding: 70px;
+    }
+
+    .about-klivio-img img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* NOUS CONTACTER */
+
+    .contact-us {
+        padding: 35px 20px;
+    }
+
+    .contact-us h2 {
+        font-size: 25px;
+        text-align: center;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .contact-us form {
+        padding: 30px 0 0;
+        gap: 20px;
+    }
+        
+
+    .contact-us input {
+        width: 100%;
+    }
+
+    .contact-us textarea {
+        height: 180px;
+    }
+
+    .contact-us button {
+        width: 100%;
+    }
+
+    /* FOOTER */
+
+    footer {
+        height: auto;
+    }
+
+    #logo-footer {
+        width: 150px;
+        height: auto;
+    }
+
+
+    .informations {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .mentions-legales {
+        text-align: center;
+    }
+    
+    .coordonnees h3 {
+        text-align: center;
+    }
+
 }
 
