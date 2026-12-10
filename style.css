@@ -680,7 +680,7 @@ footer {
     align-items: flex-start;
     width: 88%;
     margin: auto;
-    padding-top: 90px;
+    padding-top: 70px;
 }
 
 #logo-footer {  
@@ -692,12 +692,16 @@ footer {
 .informations {
     display: flex;
     flex-direction: row;
-    gap: 100px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 150px;
+    width: auto;
 }
 
 .mentions-legales {
     color: #FFFFFF;
-    margin-right: 100px;
+    margin-right: 0;
+    margin-left: 250px;
 }
 
 .mentions-legales h3,
@@ -879,6 +883,7 @@ footer .footer-buttons {
         height: 350px;
         padding: 20px;
         text-align: center;
+        background-image: linear-gradient(94.01deg, rgba(68, 221, 138, 0.8) 3.11%, rgba(21, 183, 226, 0.8) 98.45%), url(maquette/pexels-polina-zimmerman-3747457\ 1.png);
         background-size: cover;
     }
 
@@ -1157,17 +1162,12 @@ footer .footer-buttons {
 
     .mentions-legales {
         margin-right: 0;
+        margin-left: 0;
         text-align: center;
     }
-
-    .coordonnees {
-        text-align: center;
-    }
-
 
     .coordonnees {
         margin: 0 auto;
-        align-items: flex-start;
         text-align: left;
     }
 
@@ -1183,16 +1183,11 @@ footer .footer-buttons {
         font-size: 13px;
     }
 
-    .end .footer-buttons {
+    .end .footer-buttons,
+    .footer-divider,
+    .rights  {
         display: none;
     }
 
-    .footer-divider {
-        display: none;
-    }
-
-    .rights {
-        display: none;
-    }
 }
 
