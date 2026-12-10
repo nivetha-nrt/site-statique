@@ -137,6 +137,8 @@ header {
     vertical-align: middle;
 }
 
+
+
 /* HERO */
 
 .hero {
@@ -144,7 +146,7 @@ header {
     background-size: 100% 100%;
     background-position: center;
     height: 550px;
-    width: 1,680px;
+    width: 100%;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -364,7 +366,6 @@ header {
     color: #152237;
     border: none;
     border-radius: 6px;
-    font-family: Montserrat, sans-serif;
     font-size: 16px;
     cursor: pointer;
 }
@@ -443,7 +444,7 @@ header {
 .avantage-item {
     display: flex;
     align-items: flex-start;
-    font-weight: 400px;
+    font-weight: 400;
     font-size: 26px;
     line-height: 28px;
     letter-spacing: -1.5%;
@@ -506,7 +507,7 @@ header {
 .create-item {
     display: flex;
     align-items: flex-start;
-    font-weight: 400px;
+    font-weight: 400;
     font-size: 26px;
     line-height: 28px;
     letter-spacing: -1.5%;
@@ -542,7 +543,7 @@ header {
     padding-left: 190px;
     padding-right: 190px;
     box-sizing: border-box;
-    font-weight: 400px;
+    font-weight: 400;
     font-size: 20px;
     line-height: 28px;
     letter-spacing: -1.5%;
@@ -583,7 +584,6 @@ header {
 .contact-us h2 {
     width: 393;
     height: 36;
-    font-family: Montserrat;
     font-weight: 900;
     color: #152237;
     font-size: 40px;
@@ -829,4 +829,45 @@ footer .footer-buttons {
     height: 40px;
     padding: 5px;
     object-fit: contain;
+}
+
+
+
+/* RESPONSIVE TELEPHONE */
+
+
+
+/* HERO */
+
+@media screen and (max-width: 480px) {
+    .hero {
+        height: 350px;
+        padding: 20px;
+        text-align: center;
+        align-items: center;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+
+/* LES FORMATIONS POPULAIRES ET LES FORMATIONS RÉCENTES */
+
+    .populars-formations,
+    .recent-formations {
+        padding: 35px 20px;
+    }
+
+    .populars-formations h2,
+    .recent-formations h2 {
+        font-size: 28px;
+        text-align: center;
+    }
+    
+
 }
