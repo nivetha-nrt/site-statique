@@ -93,6 +93,10 @@ header {
 
 }
 
+.navbar label {
+    display: none;
+}
+
 .search button {
     background: transparent;
     border: none;
@@ -474,6 +478,10 @@ header {
     box-sizing: border-box;
 }
 
+.create .responsive-title {
+    display: none;
+}
+
 .create img {
     width: 50%;
     height: 550px;
@@ -833,7 +841,35 @@ footer .footer-buttons {
 
     /* NAVBAR */
 
- 
+    .navbar {
+        padding: 20px;
+        height: auto;
+        gap: 20px;
+    }
+
+    .navbar .logo img {
+        width: 90px;
+    }
+
+    .navbar label {
+        width: 30px;
+        display: flex;
+        align-items: space-around;
+        cursor: pointer;
+    }
+
+
+    .navbar .formation-link {
+        display: none;
+    }
+
+    .navbar .search {
+        display: none;
+    }
+
+    .navbar .buttons {
+        display: none;
+    }
 
 
     /* HERO */
@@ -842,7 +878,7 @@ footer .footer-buttons {
         height: 350px;
         padding: 20px;
         text-align: center;
-        align-items: center;
+        background-size: cover;
     }
 
     .hero h1 {
@@ -885,7 +921,7 @@ footer .footer-buttons {
     }
 
     .formation-item p {
-        font-size: 15px;
+        font-size: 14px;
     }
 
     .price {
@@ -919,7 +955,7 @@ footer .footer-buttons {
         line-height: 25px;
     }
 
-    .avis p{
+    .avis p {
         font-size: 14px;
     }
 
@@ -969,15 +1005,20 @@ footer .footer-buttons {
         gap: 35px;
     }
 
+    .create .responsive-title {
+        display: flex;
+        text-align: center;
+        font-size: 28px;
+        line-height: 1.2;
+    }
+
     .create img {
         width: 100%;
         height: auto;
     }
 
     .create h2 {
-        text-align: center;
-        font-size: 28px;
-        line-height: 1.2;
+        display: none;
     }
 
     .create-list {
@@ -1039,6 +1080,10 @@ footer .footer-buttons {
         text-align: center;
     }
 
+    .contact-us h2::after {
+        display: none;
+    }
+
     .form-row {
         flex-direction: column;
         gap: 20px;
@@ -1068,24 +1113,46 @@ footer .footer-buttons {
         height: auto;
     }
 
+    .end {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-top: 40px;
+        padding-bottom: 30px;
+        gap: 35px;
+    }
+
     #logo-footer {
         width: 150px;
         height: auto;
     }
 
-
     .informations {
         flex-direction: column;
-        gap: 10px;
+        gap: 30px;
+
     }
 
-    .mentions-legales {
-        text-align: center;
-    }
-    
+    .mentions-legales h3,
     .coordonnees h3 {
-        text-align: center;
+        font-size: 14px;
+        
     }
 
+    .mentions-legales a,
+    .coordonnees-item {
+        font-size: 13px;
+    }
+
+    .end .footer-buttons {
+        display: none;
+    }
+
+    .footer-divider {
+        display: none;
+    }
+
+    .rights {
+        display: none;
+    }
 }
 
