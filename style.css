@@ -1016,14 +1016,16 @@ footer .footer-buttons {
     .create {
         flex-direction: column;
         padding: 35px 20px;
-        gap: 20px;
+        gap: 35px;
     }
 
     .create .responsive-title {
         display: flex;
+        justify-content: center;
         text-align: center;
-        font-size: 28px;
+        font-size: 30px;
         line-height: 1.2;
+        width: 100%;
     }
 
     .create img {
@@ -1038,20 +1040,24 @@ footer .footer-buttons {
 
     .create-list {
         width: 100%;
-        padding-left: 15px;
-
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
     }
 
     .create-item {
+        display: flex;
+        align-items: flex-start;
+        justify-content: flex-start;
         font-size: 17px;
-        line-height: 20px;
+        width: 100%;
     }
 
     .create-item img {
         width: 26px;
         height: 26px;
-        margin-right: 10px;
-        flex-shrink: 0;
+        min-width: 26px;
+        margin-right: 20px;
     }
 
 
