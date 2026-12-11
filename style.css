@@ -465,7 +465,7 @@ header {
 }
 
 
-/*CREEZ VOS FORMATIONS AVEC KLIVIO    */
+/*CREEZ VOS FORMATIONS AVEC KLIVIO  */
 
 .create {
     display: flex;
@@ -841,7 +841,7 @@ footer .footer-buttons {
 
     
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 1200px) {
 
     /* NAVBAR */
 
