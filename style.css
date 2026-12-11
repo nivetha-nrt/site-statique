@@ -857,11 +857,10 @@ footer .footer-buttons {
     }
 
     .navbar  #menu-hamburger {
-        width: 30px;
+        width: auto;
         display: flex;
         justify-content: space-around;
         cursor: pointer;
-        padding-right: 55px;
     }
 
     .navbar .formation-link {
@@ -916,6 +915,7 @@ footer .footer-buttons {
 
     .formation-item {
         width: 100%;
+        cursor: pointer;
     }
 
     .formation-image {
