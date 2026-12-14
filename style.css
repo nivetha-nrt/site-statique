@@ -202,20 +202,22 @@ header {
 
 .formation-list {
     display: flex;
-    justify-content: space-between;
-    gap: 35px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
 }
 
 
 .formation-item {
-    width: 25%;
+    flex: 1 1 250px;
+    max-width: 300px;
     min-width: 0;
 }
 
 
 .formation-image {
     width: 100%;
-    height: 233px;
+    height: 180px;
     position: relative;
     margin-bottom: 28px;
 }
@@ -250,7 +252,7 @@ header {
 
 .formation-item h3 {
     color: #152237;
-    font-size: 25px;
+    font-size: 22px;
     font-weight: 800;
     margin-bottom: 10px;
     margin-left: 10px;
@@ -330,7 +332,7 @@ header {
 
 .recent-formations .formation-item h3 {
     color: #FFFFFF;
-    font-size: 25px;
+    font-size: 22px;
     font-weight: 800;
     margin-bottom: 10px;
 }
@@ -907,21 +909,24 @@ footer .footer-buttons {
     }
 
     .formation-list {
-        flex-direction: column;
-        gap: 35px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
     }
 
     .formation-item {
-        width: 100%;
+        flex: 0 1 300px;
+        max-width: 100%;
         cursor: pointer;
     }
 
     .formation-image {
-        height: 200px;
+        height: 180px;
+        width: 100%;
     }
 
     .formation-item h3 {
-        font-size: 23px;
+        font-size: 18px;
     }
 
     .formation-item p {
