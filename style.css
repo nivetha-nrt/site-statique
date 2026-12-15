@@ -203,13 +203,12 @@ header {
 .formation-list {
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
+    justify-content: space-between;
     gap: 30px;
 }
 
 
 .formation-item {
-    flex: 1 1 250px;
     max-width: 300px;
     min-width: 0;
 }
@@ -909,20 +908,16 @@ footer .footer-buttons {
     }
 
     .formation-list {
-        flex-wrap: wrap;
         justify-content: center;
-        gap: 25px;
     }
 
     .formation-item {
-        flex: 0 1 300px;
-        max-width: 100%;
-        cursor: pointer;
+        width: 100%;
     }
 
     .formation-image {
-        height: 180px;
-        width: 100%;
+        height: 200px;
+        width: 300px;
     }
 
     .formation-item h3 {
