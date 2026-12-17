@@ -205,6 +205,11 @@ header {
     cursor: pointer;
 }
 
+.hero button a {
+    text-decoration: none;
+    color: inherit;
+}
+
 .hero button:hover {
     background-color: #152237;
     color: #FFFFFF;
