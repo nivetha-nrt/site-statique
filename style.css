@@ -197,7 +197,8 @@ header {
 
 .hero button {
     width: 130px;
-    height: 40px;
+    min-height: 48px;
+    padding: 10px;
     border-radius: 6px;
     border: none;
     font-weight: 400;
@@ -209,6 +210,7 @@ header {
     text-decoration: none;
     color: inherit;
 }
+
 
 .hero button:hover {
     background-color: #152237;
@@ -938,7 +940,7 @@ footer .inscription:hover {
         height: 350px;
         padding: 20px;
         text-align: center;
-        background-image: linear-gradient(94.01deg, rgba(68, 221, 138, 0.8) 3.11%, rgba(21, 183, 226, 0.8) 98.45%), url(maquette/pexels-polina-zimmerman-3747457\ 1.png);
+        background-image: linear-gradient(94.01deg, rgba(68, 221, 138, 0.8) 3.11%, rgba(21, 183, 226, 0.8) 98.45%), url(maquette/pexels-polina-zimmerman-3747457\ 1.webp);
         background-size: cover;
     }
 
